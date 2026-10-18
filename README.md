@@ -1,22 +1,10 @@
-# LLM Replay Proxy
+# Llm Replay Proxy
+
+![Llm Replay Proxy cover](assets/readme-cover.svg)
 
 Record and replay OpenAI-compatible API calls for deterministic local tests.
 
-![LLM Replay Proxy cover](assets/readme-cover.svg)
-
-## Where things live
-
-```text
-.github/        CI workflow
-examples/       sample inputs
-src/            package source
-tests/          test coverage
-.gitignore      project file
-```
-
-## Shape of the tool
-
-![Workflow diagram](assets/readme-diagram.svg)
+`Python`
 
 ## Start here
 
@@ -27,8 +15,18 @@ python -m pip install -e ".[dev]"
 llm-replay examples/request.json
 ```
 
-## Why this shape
+## Project map
 
-- Designed as a focused model evaluation repo.
-- Keeps setup short.
-- Prioritizes readable output over infrastructure.
+```text
+.github/        CI workflow
+examples/       sample inputs
+src/            package source
+tests/          test coverage
+.gitignore      project file
+```
+
+## Repository
+
+[Open the source on GitHub →](https://github.com/mertefekurt/llm-replay-proxy)
+
+[MIT License](LICENSE)
